@@ -5,7 +5,7 @@
 Two AI agents and one shared folder. Muse reads your new Instagram saves every week. Claude turns them into a short digest, brings back one old idea you forgot about, and files everything in Obsidian by week.
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Instagram saves] -->|Saturday| B[Muse]
     B -->|writes one file| C[(Google Drive folder)]
     C -->|Saturday, 43 minutes later| D[Claude]
