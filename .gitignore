@@ -1,0 +1,6 @@
+# Your own saves are private. Only the made-up example belongs in the repo.
+archive-*.jsonl
+saves-*.jsonl
+digest-log-*.json
+!example/saves-2026-01-03.jsonl
+__pycache__/
