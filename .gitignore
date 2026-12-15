@@ -3,4 +3,5 @@ archive-*.jsonl
 saves-*.jsonl
 digest-log-*.json
 !example/saves-2026-01-03.jsonl
+!example/digest-log-2026-01-03.json
 __pycache__/

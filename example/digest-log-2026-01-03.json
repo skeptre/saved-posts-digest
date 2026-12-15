@@ -1,0 +1,27 @@
+{
+  "processed_files": ["saves-2026-01-03.jsonl"],
+  "new_posts": 2,
+  "total_saved": 120,
+  "titles": {
+    "10000000000000001": "Three small scripts for the weekend",
+    "10000000000000002": "When to salt pasta water"
+  },
+  "skip": [],
+  "kept": [
+    {
+      "media_id": "10000000000000001",
+      "takeaway": "Made-up example. Small scripts that solve your own problems are good practice.",
+      "try": "Write the file renamer first.",
+      "check": null
+    }
+  ],
+  "old_idea": {
+    "media_id": "10000000000000000",
+    "title": "Turn your logs into a timeline",
+    "username": "example_security",
+    "permalink": "https://www.instagram.com/p/EXAMPLE0/",
+    "why_now": "Made-up example. It fits the log project you are working on.",
+    "do": "Put ten log lines in time order."
+  },
+  "problems": null
+}
