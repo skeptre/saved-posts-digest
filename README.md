@@ -63,9 +63,11 @@ Your saves say a lot about you. Keep the Drive folder private, never commit your
 | Part | Status |
 |---|---|
 | Muse export, weekly file and split archive | Run once, files checked |
-| Claude digest, including its log | Run twice, finished without help |
-| Muse running on a timer with nobody watching | Run once, with no new saves to find |
-| A digest with real new saves | Not yet. First weekly run: 19 and 20 December 2026 |
+| Claude digest, including its log | Run 4 times, finished without help |
+| Muse running on a timer | Run twice: once with no new saves, once with 5 |
+| A digest with real new saves | Run once: 5 new saves, 1 kept |
+| An old post, saved today, counts as a new save | Not yet |
+| The weekly schedule on both sides | Not yet. First run: 19 and 20 December 2026 |
 | These prompts in this cleaned-up form | Not yet |
 
 ## How it was made
