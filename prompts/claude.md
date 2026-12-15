@@ -71,8 +71,36 @@ a waiting approval.
 
 ## Put it in Obsidian
 
-The scheduled task could not reach the Obsidian vault in our test, so it writes everything to the log instead. `to_obsidian.py` turns that log into notes. Run it yourself, or ask Claude to run it in a chat that can open your vault:
+`to_obsidian.py` turns a digest log into notes. There are two ways to run it.
+
+**By hand**, after a digest:
 
 ```
 python3 to_obsidian.py digest-log-<date>.json <folder with the saves files> "<vault>/Saved Posts"
 ```
+
+**In the same scheduled task**, if your vault is a private GitHub repo. Our own task does this. The shorter text here has not been run yet. Make your own copy of this repo first, so nobody else can change the script that touches your vault.
+
+Add this line to SAFETY:
+
+```
+- On GitHub you may only push one new branch to <YOU/YOUR-VAULT> and
+  open one pull request for it. Never push to main, never force-push
+  and never merge it yourself.
+```
+
+Add this before FINAL MESSAGE:
+
+```
+STEP 6. OBSIDIAN NOTES
+If any part of this step fails, do not try another route. Finish the
+digest and put the exact error at the end of it.
+1. Clone <YOU/YOUR-VAULT> and <YOUR COPY OF saved-posts-digest>.
+2. Put this run's log and the saves files it lists into one new folder.
+3. On a new branch from main, run this from the saved-posts-digest clone:
+   python3 to_obsidian.py <log> <that folder> "<vault clone>/Saved Posts"
+   Change no existing note.
+4. Commit, push the branch and open a pull request.
+```
+
+Check the first run. One of our scheduled tasks could not open the vault repo, and the run was still marked as succeeded.
