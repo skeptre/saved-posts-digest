@@ -1,5 +1,7 @@
 # Saved posts digest
 
+**Work in progress.** See [what has been tested](#what-has-been-tested) before you copy it.
+
 Two AI agents and one shared folder. Muse reads your new Instagram saves every week. Claude turns them into a short digest and brings back one old idea you forgot about.
 
 ```mermaid
