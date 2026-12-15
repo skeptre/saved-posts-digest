@@ -46,7 +46,8 @@ If nothing fits, say so. Do not force one.
 
 STEP 5. LOG
 Create digest-log-<today, YYYY-MM-DD>.json in the same folder with:
-processed_files, shown_new, shown_old (lists of media_id), total_saved.
+processed_files, shown_new, shown_old (lists of media_id), total_saved,
+problems (any step that failed, with the exact error, or null).
 If that name exists, add -2.
 
 FINAL MESSAGE, under 250 words, plain English:
